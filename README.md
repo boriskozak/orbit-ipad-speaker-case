@@ -8,6 +8,8 @@ A raspberry bean-shaped case, pink removable-iPad cradle and carry handle, and t
 
 ## Start here
 
+**[Animated 3D assembly guide](https://orbit-print-room-boris.bkozak.chatgpt.site/assembly)** — rotate/explode the actual parts, play assembly steps, and follow hardware lists and checklists. [Source and local-running instructions](docs/animated-assembly-guide/README.md).
+
 1. [Illustrated assembly guide — 14 pages](docs/Orbit-Visual-Assembly-Guide-R1.pdf)
 2. [Hardware-store list](docs/Orbit-Hardware-Store-List.md)
 3. [Two-printer queues, colors, filament and times](docs/Orbit-P08C-Two-Printer-Guide.md)

@@ -1,0 +1,17 @@
+{
+  "parts": [
+    {
+      "name": "orbit-assembly.glb.gz.part001",
+      "sha256": "3f6b1d0ba4a40595320448aa53ed58406ed60502b07376d6628757e6f530c6cb"
+    },
+    {
+      "name": "orbit-assembly.glb.gz.part002",
+      "sha256": "12b1233f225856711f9bf9e8cdcba8d9520fd18751cc7fb1750ef25bc0dbe008"
+    },
+    {
+      "name": "orbit-assembly.glb.gz.part003",
+      "sha256": "a0e2f6e4b36c9957ce9f7d712c17177b91cb5e03c1863829ec6764e817a01de2"
+    }
+  ],
+  "decompressed_sha256": "b0c7daabe7af4bb9aa41a8f97dae3e01bf3844406dfd63bd66e5df27a8d40a35"
+}
