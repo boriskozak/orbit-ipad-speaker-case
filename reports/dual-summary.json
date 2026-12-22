@@ -1,0 +1,27 @@
+{
+  "case_parts_complete_once": true,
+  "case_part_count": 38,
+  "geometry_changed": "Only the knob test cuff; all finished-case geometry unchanged",
+  "K1C_nozzle_mm": 0.4,
+  "P1S_nozzle_mm": 0.6,
+  "PLA_density_g_cm3": 1.24,
+  "printed_case_model_g": 999.6738276263887,
+  "finished_cellular_reference_g": 2457.6738276263886,
+  "finished_wifi_reference_g": 2446.6738276263886,
+  "color_consumption_g": {
+    "spare": 241.2791,
+    "pink": 412.48859999999996,
+    "raspberry": 786.6913,
+    "dark": 66.66603042602539,
+    "cream": 45.540000000000006
+  },
+  "total_filament_g": 1552.6674849953652,
+  "machine_hours": {
+    "P1S": 31.97045884874132,
+    "K1C": 25.60620972222222
+  },
+  "physical_fit_verified": false,
+  "elapsed_slicer_hours": 33.46082724826388,
+  "single_spool_schedule_verified": true,
+  "revision": "P08C-R1"
+}

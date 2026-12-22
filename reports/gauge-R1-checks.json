@@ -1,0 +1,101 @@
+{
+  "change": "Only corrected knob test cuff; full closed cap, case, K1C and full-print plates unchanged",
+  "crop_Z_from_original_print_cap_mm": 9.8,
+  "size_mm": [
+    29.99664306640625,
+    29.993293285369873,
+    25.60031032562256
+  ],
+  "volume_mm3": 3906.892896921808,
+  "watertight": true,
+  "open_bore_ray_tests_XY_offsets_mm": [
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      -5,
+      0
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      -5
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      -10,
+      0
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      -10
+    ]
+  ],
+  "other_eight_gauge_objects_unchanged": true,
+  "all_source_plate_placements_unchanged": true,
+  "case_mesh_hashes_unchanged": {
+    "right_battery_front_clip.stl": "33d778d31a7a2b78a0e2d57d116c6d743b0d586712e0972ff0c52a3bf757f72b",
+    "cat_eyes.stl": "90844da648046c240e801905e3d5d91893e7fb3bce75e5ef5a48c007a2d5096b",
+    "left_base_shim_3.stl": "14a75d3140ae16df902707048daf370e4e2f4a3c45328450d3204cb2d2d2bb59",
+    "right_grille_mesh.stl": "0f75ba7e8ad911fad2d9babc99a0cb3d73038b592d3764f05a048b249ec6963c",
+    "battery_cable_bay_lid.stl": "23587445861f47a04011b64c9c618830409648c4e312087a5657b8205cc92b97",
+    "cream_knob_cap.stl": "ee986f0e94804e24612d4ef6ab892c25865ec9ada7322c186071ea9a1bb310d5",
+    "left_clamp_foot_2.stl": "70eb65450bbdcede0165a43a72bcecd403fd691a81352f76185404c19e7bbcd4",
+    "ipad_swing_latch.stl": "e9673670a3bf5781828628087e3d9c720fcc5ba6386f4585ba2c43da34dcd3dd",
+    "handle_sleeve_right.stl": "660301945c9b68ece776296bc1e0384c5666b8bb483a35df25ab9cbff2951b27",
+    "handle_left.stl": "8819056bf1f23eb3a5df05ec597c187bdcb771a06712f5172b5bb64284f87803",
+    "right_base_shim_3.stl": "91cbf693af2482cdb3f80170d0991b209334cd22a14ce7d0a29d6be2eeb754a0",
+    "nameplate_text.stl": "e3943761473ca9159a0ea16d849702af6b674518acc1f19e7415b6c6dd630e56",
+    "bean_left.stl": "f8786527629f2b40035c78a4b9005987b245055c7d00a8142d61d83a7d2a8189",
+    "right_base_shim_1.stl": "9e68f4b1112a3f058bd5921ae88bcde7f1299fa4d853f18683ea608ddd53fd9b",
+    "handle_right.stl": "f4c57a1872ce8df6a00257921b20b404efdd5520973b6e5ea53ed053fd6abed7",
+    "battery_spacer_6mm.stl": "6a5629740f0925e8b5acc3f062a08e52acf26ddf0d8d9632005b20b296b2bb82",
+    "right_grille.stl": "81fd711c380dff07e6aedae606d88a9c2095638df3afe5b824e2e24093b34521",
+    "paw_inlays.stl": "0090419a26cd391c62bbfd727999136e65c7f93229a0994df718eb741fce7b95",
+    "nameplate_cream.stl": "5d8e9176a5a79b5618ff3adfd9c3f61fb3ef5b44b27fbe5a9fbb07687ad36df8",
+    "handle_crown.stl": "35186696c0eb483346d149b27e87a8b2eb359c2a01116f274eaaf81027a65b49",
+    "right_clamp_foot_2.stl": "26cf31f5e1a29e1cc467d051654290a06d062c51a58a2ae15144b54576f217d5",
+    "left_grille_mesh.stl": "83e0e97d8d170e91513a30cbf0bde169fdd378aa484d8067ddc38331fdc7105a",
+    "saddle_right.stl": "d597a5ab5df191889568fc6cc8604b53363da686d8341e6f33df713d7de28ef6",
+    "left_base_shim_2.stl": "d1e78d146d617dc36616750209199305f60e16b71bc39635bdaddc9a8a637765",
+    "battery_bridge.stl": "fc74a828bce5ad5a766b17cee5bc1393bc59d0621dba554060b775ecb9ca54d8",
+    "battery_bay_right.stl": "b5122f785bfb78bbf7b71ddd6c491579b9fd3e4919ae41153ea1301e16218900",
+    "left_battery_front_clip.stl": "e5dfb180e83fd3173ea2d9c94d3e899890924417b36e86b8934a57404e5566c2",
+    "right_clamp_foot_1.stl": "5f9d26341e43738657f88e1acbba1719830f9b0c5999c2913d59f482c64db471",
+    "handle_sleeve_left.stl": "eec908116330911a01c32286788d52f963e0db2c6f882ec5440e8897f83cb0c3",
+    "battery_bay_left.stl": "397eb83c2ee594a2ea0a84e0a2109b10a39a3e506c12724dc38714adbfc4aa79",
+    "left_base_shim_1.stl": "13827c5c9027edeeb6372f5bbfc196e50c66db014e3ddf826b5caecf3bf1b508",
+    "bean_center.stl": "ba6dd445c02ecb1b7385e5bb3bd57ddfb49287398bdef398cdabe5a90c9ab29b",
+    "left_clamp_foot_1.stl": "4ac5ec71766f6a7435811c5d1c4f1de0095891f49900078839a44eafa909c176",
+    "bean_right.stl": "69159dfd92623c9d910f03b9f8d5cf253dde50afcac912eb633733fd27dc1b17",
+    "cat_dark.stl": "7e4493e07c6ac5bb0a28b835769c377fed857859b22a9742ce37969be88032b7",
+    "right_base_shim_2.stl": "08f3eb0aed78a44becd95a02db7667044384f9d845b1a74f38cb4663b27e62be",
+    "saddle_left.stl": "d481174bfda75887564d418cd6a02a6eec024298d83e3454ace78a655ac318ba",
+    "left_grille.stl": "1e9c6017d805b445dd5be8a6b78b354895b432fa11f5eac8cd5b097640f789d8"
+  },
+  "gauge_STL_sha256": "1b5fb51791cee8dca9f6c38557d33cbe734a3136902b3b5c0124a00e274149a6",
+  "physical_fit": "Unverified; print and test on actual factory knob",
+  "STEP": {
+    "name": "fit_knob_bore_R1",
+    "facets": 658,
+    "occt_valid": true,
+    "volume_cm3": 3.9109136860823948,
+    "source_simplified_volume_cm3": 3.9109136932333093,
+    "format": "Planar faceted BRep, voids retained;0.08mm local simplification tolerance"
+  }
+}

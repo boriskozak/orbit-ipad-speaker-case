@@ -20,15 +20,23 @@ Assembly dimensions: **533.075 × 201.824 × 299.505 mm**. Largest part axis: **
 ## Repository contents
 
 - `cad/Parts`: current part meshes in print coordinates. Use `fit_knob_bore_R1.stl`; the faulty closed gauge is deliberately excluded.
-- `cad/Assembly-STL`: assembled-coordinate meshes for inspection/rendering.
-- `cad/STEP`: faceted STEP exchange snapshots, not a native editable feature tree.
-- `cad/Frozen` and `cad/Reference`: preserved BREP/proxy and interface references. Proxy shapes are not scans of production hardware.
+- `cad/Assembly-STL*.zip`: assembled-coordinate meshes for inspection/rendering.
+- `cad/STEP*.zip`: faceted STEP exchange snapshots, not a native editable feature tree.
+- `cad/Frozen.zip` and `cad/Reference.zip`: preserved BREP/proxy and interface references. Proxy shapes are not scans of production hardware.
 - `docs`: current guide, print queues, hardware, actual CAD illustrations.
 - `reports`: geometry/slice audits; these distinguish calculated checks from physical validation.
 - `source/legacy`: original iterative CAD scripts, preserved as development history. Several depend on earlier local checkpoints not included here. They are **not a verified one-command rebuild** of the final case. Exported current part meshes are the fabrication reference.
 - `source/assembly-guide`: guide rendering and R1 repair scripts with original workspace-relative paths; adaptation is required to run from this repository layout.
 
-Pre-sliced printer bundles accompany the project distribution. The guide defines exactly which plates to run. Do not run both printer queues' superseded duplicates. Check any supplied project in the appropriate slicer before printing, and do not scale models.
+Pre-sliced printer files are in [`print/P1S`](print/P1S), [`print/K1C/Projects`](print/K1C/Projects), and [`print/K1C/GCODE`](print/K1C/GCODE). The guide defines exactly which plates to run. Do not run both printer queues' superseded duplicates. Check any supplied project in the appropriate slicer before printing, and do not scale models.
+
+## Downloading the print files
+
+Use GitHub **Code → Download ZIP**, then extract the repository. Unsplit P1S and K1C `.3mf` projects are directly usable in their matching slicers. Three larger projects (K1C K01, P1S 02 and P1S 03) exceed the upload transport limit and are stored as numbered `.3mf.partNNN` chunks. The restore script below joins them into byte-identical native projects and verifies their SHA-256 checksums. Do not open or send the numbered chunks directly. Large STEP/reference assets and the separate K1C GCODE are losslessly compressed as `.gz` to keep transfers smaller. First extract the CAD ZIPs into `cad/` if you need those optional exchange/reference files. Then run `python tools/unpack_assets.py` from the downloaded repository to restore and checksum-verify all of them, or extract an individual `.gz` with a gzip-capable archive tool. Never send a `.gz` file directly to a printer. The script preserves the packed files and refuses to overwrite a different local file.
+
+For the P1S, begin with [`01-fit-first-R1.3mf`](print/P1S/01-fit-first-R1.3mf). The old closed gauge is excluded. For the K1C, begin with K00; source project and GCODE are provided. Follow the [queue and color plan](docs/Orbit-P08C-Two-Printer-Guide.md), especially the raspberry mesh color and single-spool handoff.
+
+External concept-source images are omitted from this public snapshot.
 
 ## Contributing
 

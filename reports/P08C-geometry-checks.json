@@ -1,0 +1,149 @@
+{
+  "W_D_H_mm": [
+    533.0754089355469,
+    201.82399940490723,
+    299.5050713974051
+  ],
+  "bounds_mm": [
+    [
+      -266.5405578613281,
+      -27.6954288482666,
+      -0.00507139740511775
+    ],
+    [
+      266.53485107421875,
+      174.12857055664062,
+      299.5
+    ]
+  ],
+  "max_part_axis_mm": 236.0,
+  "printed_CAD_solid_g": 1165.0445853442266,
+  "pair_collisions_over0_5mm3": [],
+  "fixed_parts_byte_unchanged": {
+    "bean_left": true,
+    "bean_center": true,
+    "bean_right": true,
+    "handle_left": true,
+    "handle_crown": true,
+    "handle_right": true,
+    "handle_sleeve_left": true,
+    "handle_sleeve_right": true,
+    "saddle_left": true,
+    "saddle_right": true,
+    "ipad_swing_latch": true
+  },
+  "interface_checks": [
+    {
+      "side": "left",
+      "check": "measured shaped speaker",
+      "unexpected_overlaps_mm3": []
+    },
+    {
+      "side": "left",
+      "check": "12 mm assumed cable corridor",
+      "unexpected_overlaps_mm3": []
+    },
+    {
+      "side": "left",
+      "check": "radiator clearance placeholder",
+      "unexpected_overlaps_mm3": []
+    },
+    {
+      "hardware": "left_clamp_foot_1-M3x20-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left_clamp_foot_2-M3x20-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left_clamp_foot_2-nut-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left_clamp_foot_1-nut-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left-grille-M3x6-3.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left-grille-M3x6-2.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left-grille-M3x6-1.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left-grille-nut-1.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left-grille-nut-2.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "left-grille-nut-3.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "side": "right",
+      "check": "measured shaped speaker",
+      "unexpected_overlaps_mm3": []
+    },
+    {
+      "side": "right",
+      "check": "12 mm assumed cable corridor",
+      "unexpected_overlaps_mm3": []
+    },
+    {
+      "side": "right",
+      "check": "radiator clearance placeholder",
+      "unexpected_overlaps_mm3": []
+    },
+    {
+      "hardware": "right_clamp_foot_1-M3x20-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right_clamp_foot_2-M3x20-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right_clamp_foot_2-nut-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right_clamp_foot_1-nut-installed.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right-grille-M3x6-3.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right-grille-M3x6-1.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right-grille-M3x6-2.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right-grille-nut-3.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right-grille-nut-1.stl",
+      "printed_part_overlaps_mm3": []
+    },
+    {
+      "hardware": "right-grille-nut-2.stl",
+      "printed_part_overlaps_mm3": []
+    }
+  ],
+  "ipad_upward_removal_latch_open": "Clear at sampled positions 0, 6, 30, 60, 120, 180, 240 mm",
+  "physical_fit_verified": false
+}

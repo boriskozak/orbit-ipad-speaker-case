@@ -1,0 +1,399 @@
+[
+  {
+    "printer": "K1C",
+    "plate": "K00-spare-checks",
+    "parts": [
+      "fit_pillow_mesh_swatch",
+      "fit_100mm_reference"
+    ],
+    "layer_mm": 0.2,
+    "seconds": 2005.157,
+    "consumed_g": 3.4306,
+    "model_g": 2.8028,
+    "colors_g": {
+      "spare": 3.4306
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        17.815,
+        62.846,
+        0.2
+      ],
+      [
+        132.186,
+        147.185,
+        35.0
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K01-pink-handle-left-crown",
+    "parts": [
+      "handle_left",
+      "handle_crown"
+    ],
+    "layer_mm": 0.28,
+    "seconds": 15911.338,
+    "consumed_g": 106.4373,
+    "model_g": 77.8223,
+    "colors_g": {
+      "pink": 106.4373
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        24.864,
+        12.279,
+        0.2
+      ],
+      [
+        198.869,
+        205.811,
+        50.88
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K02-pink-handle-right-sleeves",
+    "parts": [
+      "handle_right",
+      "handle_sleeve_left",
+      "handle_sleeve_right"
+    ],
+    "layer_mm": 0.28,
+    "seconds": 13682.177,
+    "consumed_g": 88.2613,
+    "model_g": 65.5402,
+    "colors_g": {
+      "pink": 88.2613
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        21.057,
+        12.279,
+        0.2
+      ],
+      [
+        192.593,
+        201.663,
+        50.88
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K03-spare-battery-left",
+    "parts": [
+      "battery_bay_left"
+    ],
+    "layer_mm": 0.28,
+    "seconds": 8552.038,
+    "consumed_g": 87.0956,
+    "model_g": 81.43140000000001,
+    "colors_g": {
+      "spare": 87.0956
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        36.318,
+        45.558,
+        0.2
+      ],
+      [
+        174.175,
+        181.95,
+        53.96
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K04-spare-battery-right",
+    "parts": [
+      "battery_bay_right"
+    ],
+    "layer_mm": 0.28,
+    "seconds": 8555.163,
+    "consumed_g": 87.3529,
+    "model_g": 81.56,
+    "colors_g": {
+      "spare": 87.3529
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        43.646,
+        45.558,
+        0.2
+      ],
+      [
+        181.818,
+        181.925,
+        53.96
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K05-dark-grille-mesh",
+    "parts": [
+      "left_grille_mesh",
+      "right_grille_mesh"
+    ],
+    "layer_mm": 0.2,
+    "seconds": 13693.249,
+    "consumed_g": 19.7235,
+    "model_g": 19.5858,
+    "colors_g": {
+      "raspberry": 19.7235
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        53.212,
+        60.212,
+        0.2
+      ],
+      [
+        166.387,
+        157.533,
+        117.6
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K06-raspberry-center",
+    "parts": [
+      "bean_center"
+    ],
+    "layer_mm": 0.28,
+    "seconds": 21294.748,
+    "consumed_g": 116.5819,
+    "model_g": 66.8763,
+    "colors_g": {
+      "raspberry": 116.5819
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        11.708,
+        17.239,
+        0.2
+      ],
+      [
+        208.292,
+        212.798,
+        159.24
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K07-raspberry-left-rim",
+    "parts": [
+      "left_grille"
+    ],
+    "layer_mm": 0.24,
+    "seconds": 4292.011,
+    "consumed_g": 24.2825,
+    "model_g": 16.7493,
+    "colors_g": {
+      "raspberry": 24.2825
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        45.237,
+        43.841,
+        0.2
+      ],
+      [
+        178.376,
+        176.052,
+        21.8
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "K1C",
+    "plate": "K08-raspberry-right-rim",
+    "parts": [
+      "right_grille"
+    ],
+    "layer_mm": 0.24,
+    "seconds": 4196.474,
+    "consumed_g": 23.3434,
+    "model_g": 15.9322,
+    "colors_g": {
+      "raspberry": 23.3434
+    },
+    "extrusion_centerline_bounds_mm": [
+      [
+        40.351,
+        43.978,
+        0.2
+      ],
+      [
+        173.443,
+        175.282,
+        21.8
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "01-fit-first-R1",
+    "parts": [
+      "fit_ring_130",
+      "fit_knob_bore_R1",
+      "fit_adjuster_foot",
+      "fit_adjuster_bridge",
+      "fit_100mm_reference",
+      "fit_depth_height_120",
+      "fit_pillow_mesh_swatch",
+      "fit_ring_131",
+      "fit_ring_132"
+    ],
+    "layer_mm": 0.24,
+    "seconds": 8230.46875,
+    "consumed_g": 40.89603042602539,
+    "colors_g": {
+      "dark": 40.89603042602539
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "02-plum-bean-left",
+    "parts": [
+      "bean_left"
+    ],
+    "layer_mm": 0.32,
+    "seconds": 33408.44140625,
+    "consumed_g": 304.8276062011719,
+    "model_g": 171.20344987283005,
+    "colors_g": {
+      "raspberry": 304.83
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "03-plum-bean-right-cream-paws",
+    "parts": [
+      "bean_right",
+      "paw_inlays"
+    ],
+    "layer_mm": 0.32,
+    "seconds": 35343.5859375,
+    "consumed_g": 308.88831520080566,
+    "model_g": 171.23122244943116,
+    "colors_g": {
+      "raspberry": 297.93,
+      "cream": 10.96
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "05-mint-saddle-left-clips",
+    "parts": [
+      "saddle_left",
+      "left_battery_front_clip",
+      "right_battery_front_clip"
+    ],
+    "layer_mm": 0.32,
+    "seconds": 11636.47265625,
+    "consumed_g": 107.7667236328125,
+    "model_g": 65.48380782273978,
+    "colors_g": {
+      "pink": 107.77
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "06-mint-saddle-right-fittings",
+    "parts": [
+      "saddle_right",
+      "ipad_swing_latch",
+      "right_base_shim_3",
+      "left_clamp_foot_1",
+      "left_base_shim_2",
+      "left_base_shim_3",
+      "right_clamp_foot_1",
+      "right_clamp_foot_2",
+      "left_base_shim_1",
+      "left_clamp_foot_2",
+      "right_base_shim_1",
+      "right_base_shim_2"
+    ],
+    "layer_mm": 0.32,
+    "seconds": 12032.97265625,
+    "consumed_g": 110.02449035644531,
+    "model_g": 68.75930980494248,
+    "colors_g": {
+      "pink": 110.02
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "10-mint-battery-lid-bridge",
+    "parts": [
+      "battery_cable_bay_lid",
+      "battery_bridge",
+      "battery_spacer_6mm"
+    ],
+    "layer_mm": 0.4,
+    "seconds": 5372.267578125,
+    "consumed_g": 63.39869689941406,
+    "model_g": 63.24261050058368,
+    "colors_g": {
+      "spare": 63.4
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "13-dark-cat-cream-eyes",
+    "parts": [
+      "cat_dark",
+      "cat_eyes"
+    ],
+    "layer_mm": 0.3,
+    "seconds": 5126.44482421875,
+    "consumed_g": 31.142205238342285,
+    "model_g": 15.041239112046615,
+    "colors_g": {
+      "dark": 25.36,
+      "cream": 5.78
+    },
+    "warnings": []
+  },
+  {
+    "printer": "P1S",
+    "plate": "14-cream-nameplate-knob",
+    "parts": [
+      "nameplate_cream",
+      "nameplate_text",
+      "cream_knob_cap"
+    ],
+    "layer_mm": 0.3,
+    "seconds": 3942.998046875,
+    "consumed_g": 29.214417040348053,
+    "model_g": 19.214688063814993,
+    "colors_g": {
+      "dark": 0.41,
+      "cream": 28.8
+    },
+    "warnings": []
+  }
+]

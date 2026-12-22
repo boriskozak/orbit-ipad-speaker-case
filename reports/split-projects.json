@@ -1,0 +1,30 @@
+[
+  {
+    "path": "print/P1S/03-plum-bean-right-cream-paws.3mf",
+    "bytes": 16194332,
+    "sha256": "6631858f3a6dd6284d5cc7709baad7612533d999027e299324543b567498eb33",
+    "chunks": [
+      "print/P1S/03-plum-bean-right-cream-paws.3mf.part001",
+      "print/P1S/03-plum-bean-right-cream-paws.3mf.part002",
+      "print/P1S/03-plum-bean-right-cream-paws.3mf.part003"
+    ]
+  },
+  {
+    "path": "print/P1S/02-plum-bean-left.3mf",
+    "bytes": 15785083,
+    "sha256": "5706d854cdec743b9fb5aaf2940f75b736b7e0c58041213554092c8b8dce370a",
+    "chunks": [
+      "print/P1S/02-plum-bean-left.3mf.part001",
+      "print/P1S/02-plum-bean-left.3mf.part002"
+    ]
+  },
+  {
+    "path": "print/K1C/Projects/K01-pink-handle-left-crown.3mf",
+    "bytes": 12601664,
+    "sha256": "9d770d0f722c38594cb11321a376883e93bf8c3480ed92a13f1f0d02d791c194",
+    "chunks": [
+      "print/K1C/Projects/K01-pink-handle-left-crown.3mf.part001",
+      "print/K1C/Projects/K01-pink-handle-left-crown.3mf.part002"
+    ]
+  }
+]

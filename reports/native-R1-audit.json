@@ -1,0 +1,22 @@
+{
+  "native_zip_crc_ok": true,
+  "printer": "Bambu Lab P1S",
+  "nozzle_mm": 0.6,
+  "layer_mm": 0.24,
+  "support": false,
+  "filament_slot": 3,
+  "parts": [
+    "fit_ring_130",
+    "fit_knob_bore_R1",
+    "fit_adjuster_foot",
+    "fit_adjuster_bridge",
+    "fit_100mm_reference",
+    "fit_depth_height_120",
+    "fit_pillow_mesh_swatch",
+    "fit_ring_131",
+    "fit_ring_132"
+  ],
+  "time_seconds": 8230.46875,
+  "filament_g": 40.89603042602539,
+  "warnings": ""
+}

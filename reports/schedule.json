@@ -1,0 +1,70 @@
+{
+  "01-fit-first-R1": {
+    "start_s": 0,
+    "end_s": 8230.46875
+  },
+  "02-plum-bean-left": {
+    "start_s": 8230.46875,
+    "end_s": 41638.91015625
+  },
+  "03-plum-bean-right-cream-paws": {
+    "start_s": 41638.91015625,
+    "end_s": 76982.49609375
+  },
+  "05-mint-saddle-left-clips": {
+    "start_s": 76982.49609375,
+    "end_s": 88618.96875
+  },
+  "06-mint-saddle-right-fittings": {
+    "start_s": 88618.96875,
+    "end_s": 100651.94140625
+  },
+  "10-mint-battery-lid-bridge": {
+    "start_s": 100651.94140625,
+    "end_s": 106024.208984375
+  },
+  "13-dark-cat-cream-eyes": {
+    "start_s": 106024.208984375,
+    "end_s": 111150.65380859375
+  },
+  "14-cream-nameplate-knob": {
+    "start_s": 111150.65380859375,
+    "end_s": 115093.65185546875
+  },
+  "K00-spare-checks": {
+    "start_s": 0,
+    "end_s": 2005.157
+  },
+  "K03-spare-battery-left": {
+    "start_s": 8230.46875,
+    "end_s": 16782.50675
+  },
+  "K04-spare-battery-right": {
+    "start_s": 16782.50675,
+    "end_s": 25337.66975
+  },
+  "K01-pink-handle-left-crown": {
+    "start_s": 25337.66975,
+    "end_s": 41249.007750000004
+  },
+  "K02-pink-handle-right-sleeves": {
+    "start_s": 41249.007750000004,
+    "end_s": 54931.18475
+  },
+  "K06-raspberry-center": {
+    "start_s": 76982.49609375,
+    "end_s": 98277.24409374999
+  },
+  "K07-raspberry-left-rim": {
+    "start_s": 98277.24409374999,
+    "end_s": 102569.25509374999
+  },
+  "K08-raspberry-right-rim": {
+    "start_s": 102569.25509374999,
+    "end_s": 106765.72909375
+  },
+  "K05-dark-grille-mesh": {
+    "start_s": 106765.72909375,
+    "end_s": 120458.97809374999
+  }
+}

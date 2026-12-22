@@ -1,0 +1,387 @@
+[
+  {
+    "path": "cad/STEP/battery_bay_left-faceted.step.gz",
+    "uncompressed_bytes": 929682,
+    "uncompressed_sha256": "8065fb739573ce4420c86dc7800e092f6dba3363a4a99ed43bec57a8a87b5a94"
+  },
+  {
+    "path": "cad/STEP/left_grille-faceted.step.gz",
+    "uncompressed_bytes": 1867569,
+    "uncompressed_sha256": "9449d98e49cec41291a581d3a98ca81487d286b103ef9ce0540543a997d1a4d1"
+  },
+  {
+    "path": "cad/STEP/nameplate_text-faceted.step.gz",
+    "uncompressed_bytes": 394365,
+    "uncompressed_sha256": "d9b49dd2d8e8f2418b0c012a85e72245300643503f59f9a66e3d7e680bc2d3f4"
+  },
+  {
+    "path": "cad/STEP/left_grille_mesh-faceted.step.gz",
+    "uncompressed_bytes": 41729835,
+    "uncompressed_sha256": "a51db4bbd1dc04d36409767a4675308c76ffece324c2980e17596a82cfaed3fe"
+  },
+  {
+    "path": "cad/STEP/saddle_left-faceted.step.gz",
+    "uncompressed_bytes": 688150,
+    "uncompressed_sha256": "8cd409e9f397883b42e244fa1b2db58a9d9a9b78a6661d6e85046027d69d6063"
+  },
+  {
+    "path": "cad/STEP/handle_right-faceted.step.gz",
+    "uncompressed_bytes": 9920062,
+    "uncompressed_sha256": "11cc9d07b3c9e95df7b46d5a310d4a495b920e833172e00d92b2507ff4886aa4"
+  },
+  {
+    "path": "cad/STEP/fit_pillow_mesh_swatch-faceted.step.gz",
+    "uncompressed_bytes": 6952601,
+    "uncompressed_sha256": "6a78a30f7f6ab40ea1b97f0138ca95c71d4a09747b7b677ba86bda8cf20bd8db"
+  },
+  {
+    "path": "cad/STEP/handle_sleeve_right-faceted.step.gz",
+    "uncompressed_bytes": 869969,
+    "uncompressed_sha256": "35630fc68c6db6d00229e0e1ea7e700ac6728eb4f70272d52cfe564775a737c3"
+  },
+  {
+    "path": "cad/STEP/bean_right-faceted.step.gz",
+    "uncompressed_bytes": 13209809,
+    "uncompressed_sha256": "747e844ac4a9938f29284f7fcab66738c20fbd9070a9945ebda1d9cb1d714b37"
+  },
+  {
+    "path": "cad/STEP/fit_ring_131-faceted.step.gz",
+    "uncompressed_bytes": 390399,
+    "uncompressed_sha256": "5753faadd8aa508086393ae8e783c7452279c476a1aecf9f593cb48e24b103a2"
+  },
+  {
+    "path": "cad/STEP/cat_eyes-faceted.step.gz",
+    "uncompressed_bytes": 642144,
+    "uncompressed_sha256": "2f74112e21b5b1f430a01e641875dd17afcdd7154302cdc7f54e2a6dd147bf77"
+  },
+  {
+    "path": "cad/STEP/handle_left-faceted.step.gz",
+    "uncompressed_bytes": 10071714,
+    "uncompressed_sha256": "edca7984d82cc52fcea2115495989ecc3b13dbace77b90c250f60cc76b611835"
+  },
+  {
+    "path": "cad/STEP/paw_inlays-faceted.step.gz",
+    "uncompressed_bytes": 291304,
+    "uncompressed_sha256": "835b237f6b1d9206fe8c3be6cf30a07be22c36cec2b395e4557af0f20f4bf935"
+  },
+  {
+    "path": "cad/STEP/bean_left-faceted.step.gz",
+    "uncompressed_bytes": 12755687,
+    "uncompressed_sha256": "a2b7d583a1295f30607c707f1ab167d69a72ffa71f13bec6fda10ffc2c8b58f2"
+  },
+  {
+    "path": "cad/STEP/nameplate_cream-faceted.step.gz",
+    "uncompressed_bytes": 285563,
+    "uncompressed_sha256": "c3afd88f64bae549a0339cd144ab2d0a4334af843bc8805293401c15eb3f04e5"
+  },
+  {
+    "path": "cad/STEP/fit_ring_132-faceted.step.gz",
+    "uncompressed_bytes": 411151,
+    "uncompressed_sha256": "392704435959fee4e9786b60d8511270c7d9e7c916e75fe5ca2e30ee82f59344"
+  },
+  {
+    "path": "cad/STEP/cat_dark-faceted.step.gz",
+    "uncompressed_bytes": 3058461,
+    "uncompressed_sha256": "97b7db5adff1db39d33efa73023534cf8d563b14a21e6d6106678be27de965aa"
+  },
+  {
+    "path": "cad/STEP/fit_ring_130-faceted.step.gz",
+    "uncompressed_bytes": 428422,
+    "uncompressed_sha256": "af09b32bd9cadf4ea6792cdbb26fd6e0e37e4df5d9f0c7ac91a05d02087935d5"
+  },
+  {
+    "path": "cad/STEP/handle_sleeve_left-faceted.step.gz",
+    "uncompressed_bytes": 979938,
+    "uncompressed_sha256": "751b9a78c9d81a03bb83f1bcadd21c7ab6d994769de9b4f01767bbed89261d15"
+  },
+  {
+    "path": "cad/STEP/battery_bay_right-faceted.step.gz",
+    "uncompressed_bytes": 884593,
+    "uncompressed_sha256": "116e8696fe453cb91a11b5af3247617e14a121975856f1a3ba972d34335e9502"
+  },
+  {
+    "path": "cad/STEP/right_grille_mesh-faceted.step.gz",
+    "uncompressed_bytes": 40899680,
+    "uncompressed_sha256": "4b470ac18e7c5cd613e223337edf53e193d2b8478db884ae8cb203806026f67d"
+  },
+  {
+    "path": "cad/STEP/right_grille-faceted.step.gz",
+    "uncompressed_bytes": 2026804,
+    "uncompressed_sha256": "a9f0c4d3d76b7a73937898f42f0e8dbf0dbf724df477167d9295b12c88f1fa7d"
+  },
+  {
+    "path": "cad/STEP/saddle_right-faceted.step.gz",
+    "uncompressed_bytes": 851094,
+    "uncompressed_sha256": "e54d63362fef5d56aacb99910b8566342c3d56c44b18834b057addc61428eb1a"
+  },
+  {
+    "path": "cad/STEP/handle_crown-faceted.step.gz",
+    "uncompressed_bytes": 3301809,
+    "uncompressed_sha256": "05840c20dd641041e994756347f0d39c2fa6f01913e6aeb71636330c73eb7fa3"
+  },
+  {
+    "path": "cad/STEP/cream_knob_cap-faceted.step.gz",
+    "uncompressed_bytes": 613446,
+    "uncompressed_sha256": "5bcfe11922bf2aa92f151c5c287159cf7fe6f06183c2e8d7e5dad77c5df82fbe"
+  },
+  {
+    "path": "cad/STEP/bean_center-faceted.step.gz",
+    "uncompressed_bytes": 5333346,
+    "uncompressed_sha256": "7da5182c8dd94db4e7524dfe3efa4db08329380dd06ec0a8f1061126a57be8ab"
+  },
+  {
+    "path": "cad/STEP/battery_cable_bay_lid-faceted.step.gz",
+    "uncompressed_bytes": 380003,
+    "uncompressed_sha256": "eb79edd2b654e8f450f03d99c802c12af7ba3959c72044ce12336a7f8073e350"
+  },
+  {
+    "path": "cad/Assembly-STL/fit_pillow_mesh_swatch.stl.gz",
+    "uncompressed_bytes": 1294584,
+    "uncompressed_sha256": "be3954dea6884367b8480d8f0b0be158afccaa5e79a7549f72667b6fdd9c8343"
+  },
+  {
+    "path": "cad/Assembly-STL/cat_eyes.stl.gz",
+    "uncompressed_bytes": 376084,
+    "uncompressed_sha256": "90844da648046c240e801905e3d5d91893e7fb3bce75e5ef5a48c007a2d5096b"
+  },
+  {
+    "path": "cad/Assembly-STL/handle_crown.stl.gz",
+    "uncompressed_bytes": 2303084,
+    "uncompressed_sha256": "35186696c0eb483346d149b27e87a8b2eb359c2a01116f274eaaf81027a65b49"
+  },
+  {
+    "path": "cad/Assembly-STL/nameplate_text.stl.gz",
+    "uncompressed_bytes": 388484,
+    "uncompressed_sha256": "e3943761473ca9159a0ea16d849702af6b674518acc1f19e7415b6c6dd630e56"
+  },
+  {
+    "path": "cad/Assembly-STL/bean_center.stl.gz",
+    "uncompressed_bytes": 1951984,
+    "uncompressed_sha256": "ba6dd445c02ecb1b7385e5bb3bd57ddfb49287398bdef398cdabe5a90c9ab29b"
+  },
+  {
+    "path": "cad/Assembly-STL/handle_sleeve_left.stl.gz",
+    "uncompressed_bytes": 601684,
+    "uncompressed_sha256": "eec908116330911a01c32286788d52f963e0db2c6f882ec5440e8897f83cb0c3"
+  },
+  {
+    "path": "cad/Assembly-STL/handle_sleeve_right.stl.gz",
+    "uncompressed_bytes": 599384,
+    "uncompressed_sha256": "660301945c9b68ece776296bc1e0384c5666b8bb483a35df25ab9cbff2951b27"
+  },
+  {
+    "path": "cad/Assembly-STL/left_grille_mesh.stl.gz",
+    "uncompressed_bytes": 7179384,
+    "uncompressed_sha256": "83e0e97d8d170e91513a30cbf0bde169fdd378aa484d8067ddc38331fdc7105a"
+  },
+  {
+    "path": "cad/Assembly-STL/cat_dark.stl.gz",
+    "uncompressed_bytes": 905484,
+    "uncompressed_sha256": "7e4493e07c6ac5bb0a28b835769c377fed857859b22a9742ce37969be88032b7"
+  },
+  {
+    "path": "cad/Assembly-STL/battery_bay_left.stl.gz",
+    "uncompressed_bytes": 451084,
+    "uncompressed_sha256": "397eb83c2ee594a2ea0a84e0a2109b10a39a3e506c12724dc38714adbfc4aa79"
+  },
+  {
+    "path": "cad/Assembly-STL/handle_left.stl.gz",
+    "uncompressed_bytes": 3967784,
+    "uncompressed_sha256": "8819056bf1f23eb3a5df05ec597c187bdcb771a06712f5172b5bb64284f87803"
+  },
+  {
+    "path": "cad/Assembly-STL/fit_100mm_reference.stl.gz",
+    "uncompressed_bytes": 282284,
+    "uncompressed_sha256": "57478ba95d57ed94d9181485265a309d15ac2ab8621b9266a55f363f91218cf0"
+  },
+  {
+    "path": "cad/Assembly-STL/right_grille.stl.gz",
+    "uncompressed_bytes": 1033684,
+    "uncompressed_sha256": "81fd711c380dff07e6aedae606d88a9c2095638df3afe5b824e2e24093b34521"
+  },
+  {
+    "path": "cad/Assembly-STL/right_grille_mesh.stl.gz",
+    "uncompressed_bytes": 6953484,
+    "uncompressed_sha256": "0f75ba7e8ad911fad2d9babc99a0cb3d73038b592d3764f05a048b249ec6963c"
+  },
+  {
+    "path": "cad/Assembly-STL/handle_right.stl.gz",
+    "uncompressed_bytes": 3966584,
+    "uncompressed_sha256": "f4c57a1872ce8df6a00257921b20b404efdd5520973b6e5ea53ed053fd6abed7"
+  },
+  {
+    "path": "cad/Assembly-STL/bean_left.stl.gz",
+    "uncompressed_bytes": 3986984,
+    "uncompressed_sha256": "f8786527629f2b40035c78a4b9005987b245055c7d00a8142d61d83a7d2a8189"
+  },
+  {
+    "path": "cad/Assembly-STL/bean_right.stl.gz",
+    "uncompressed_bytes": 4215684,
+    "uncompressed_sha256": "69159dfd92623c9d910f03b9f8d5cf253dde50afcac912eb633733fd27dc1b17"
+  },
+  {
+    "path": "cad/Assembly-STL/battery_bay_right.stl.gz",
+    "uncompressed_bytes": 408684,
+    "uncompressed_sha256": "b5122f785bfb78bbf7b71ddd6c491579b9fd3e4919ae41153ea1301e16218900"
+  },
+  {
+    "path": "cad/Assembly-STL/left_grille.stl.gz",
+    "uncompressed_bytes": 972684,
+    "uncompressed_sha256": "1e9c6017d805b445dd5be8a6b78b354895b432fa11f5eac8cd5b097640f789d8"
+  },
+  {
+    "path": "cad/Frozen/battery_bay_left.stl.gz",
+    "uncompressed_bytes": 522984,
+    "uncompressed_sha256": "d073ec999e39712c1c26cfd72760b5518c26f5cc471f8bfe840369d70c38a5a7"
+  },
+  {
+    "path": "cad/Frozen/battery_bay_right.stl.gz",
+    "uncompressed_bytes": 473784,
+    "uncompressed_sha256": "31e06678deb119102ed48c5b783250337163fa11cbe964b548648be1e2125e21"
+  },
+  {
+    "path": "cad/Reference/left-keepout-installed.stl.gz",
+    "uncompressed_bytes": 347984,
+    "uncompressed_sha256": "238ba1dd97416ece58ef05c1023342527018694118d4c373c465eb3faa62b456"
+  },
+  {
+    "path": "cad/Reference/measured-clearance-local.stl.gz",
+    "uncompressed_bytes": 347984,
+    "uncompressed_sha256": "4360f9a4951ec176dcbb44a1a29eb0a211baedd1e68f2938f1bf00384cacaacf"
+  },
+  {
+    "path": "cad/Reference/left-cable-clearance.stl.gz",
+    "uncompressed_bytes": 362584,
+    "uncompressed_sha256": "b3a667c3d66e521f8abc6d95f2cfb49a7059b016265bea1d2cf9dbbb7f4be812"
+  },
+  {
+    "path": "cad/Reference/right-cable-clearance.stl.gz",
+    "uncompressed_bytes": 362584,
+    "uncompressed_sha256": "d6a36fa0ce2442ffb8a0eb3da64225b85c624a5600134b562e10568d87ff2fc8"
+  },
+  {
+    "path": "cad/Reference/right-keepout-installed.stl.gz",
+    "uncompressed_bytes": 347984,
+    "uncompressed_sha256": "ece59d2dfabe75e61c143ae5f5391d4deccf7ada81de684ce4ed3f351749f67b"
+  },
+  {
+    "path": "cad/Frozen/Fit-first/P05-fit-profiles.step.gz",
+    "uncompressed_bytes": 2712842,
+    "uncompressed_sha256": "8445f7e7adc563d2ee5fbdddb46fa68617a09cf33d7c4ce7ace8ef980349a66c"
+  },
+  {
+    "path": "cad/Frozen/Reference/P05-speaker-proxy.step.gz",
+    "uncompressed_bytes": 501211,
+    "uncompressed_sha256": "ab5c5560beccc1d75d8c816365f9608f1c9e0739de9bf6c8d796201f2e3a0d1a"
+  },
+  {
+    "path": "cad/Frozen/Reference/cat-local-dark.brep.gz",
+    "uncompressed_bytes": 726506,
+    "uncompressed_sha256": "16dafa88b99b3bea5f5956ce4db1319ee6c70d4cf1ec90f7831faa4afd816e3c"
+  },
+  {
+    "path": "cad/Reference/P07H-Modified-Inputs/battery_bay_left.stl.gz",
+    "uncompressed_bytes": 442284,
+    "uncompressed_sha256": "424a1c19b052f3d5dc7835c456561fd480579742c5cfe4431ecdb914c11f835e"
+  },
+  {
+    "path": "cad/Reference/P07H-Modified-Inputs/battery_bay_right.stl.gz",
+    "uncompressed_bytes": 401984,
+    "uncompressed_sha256": "7475f795fcc874b5f0c1a76777712b147bdd4fbbe2d607da9ee10a1ea1e7f001"
+  },
+  {
+    "path": "cad/Reference/Flat-grilles/right_grille.stl.gz",
+    "uncompressed_bytes": 3145684,
+    "uncompressed_sha256": "f2a4fbc0777a490a6e31953b911e524e2b9bc632a1fa657b3be2311a35119e49"
+  },
+  {
+    "path": "cad/Reference/Flat-grilles/left_grille.stl.gz",
+    "uncompressed_bytes": 3145684,
+    "uncompressed_sha256": "22026c41bed0531496265b47a521877ebf38a93e8882722de33d1237278e750d"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/06-mint-handle-left-crown.3mf.gz",
+    "uncompressed_bytes": 1649960,
+    "uncompressed_sha256": "c17559dce08a3249479f764ae85404717affdbb1d61a10a52d27c72beb86dc74"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/00C-mint-handle-joint-tests.3mf.gz",
+    "uncompressed_bytes": 363100,
+    "uncompressed_sha256": "a66a35ec97f723f8a3e96beb02a5b3142202446b42f50988ab968ae8b7cb7927"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/10-plum-grilles.3mf.gz",
+    "uncompressed_bytes": 1412481,
+    "uncompressed_sha256": "b1aeaf96b40b26610d0a37843f9f772b775c33069f9ba10f6a34fac27468dc55"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/07-mint-handle-right-sleeves.3mf.gz",
+    "uncompressed_bytes": 1365336,
+    "uncompressed_sha256": "2b54379e3091beb4261ffad7e5a2850e9c969c2f8c07d97634a7503b62de91dc"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/11-dark-cat-cream-eyes.3mf.gz",
+    "uncompressed_bytes": 269465,
+    "uncompressed_sha256": "33daf91808648495af7c33d47f0190c86ab1a830013e70abbbf51396eb715ea9"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/02-plum-bean-right-cream-paws.3mf.gz",
+    "uncompressed_bytes": 1139049,
+    "uncompressed_sha256": "6586fa6901163c73a3e563dea6603a2a35fb290bd5236a8485be7f2726dbc3a8"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/03-plum-bean-center.3mf.gz",
+    "uncompressed_bytes": 471053,
+    "uncompressed_sha256": "647b7b5bdb196c78bf23a2ccd25cfa08965233afa6926ed46f92ef72d9fff2b5"
+  },
+  {
+    "path": "cad/Reference/P07H-Plates/01-plum-bean-left.3mf.gz",
+    "uncompressed_bytes": 1035517,
+    "uncompressed_sha256": "3a87942f01948b419b02b7fa295d1d5dab3b88b13f12264b1a0dcd12e7640ad3"
+  },
+  {
+    "path": "print/K1C/GCODE/K02-pink-handle-right-sleeves.gcode.gz",
+    "uncompressed_bytes": 48053064,
+    "uncompressed_sha256": "03cfe52b4c5eff774d3c69d90bdb1296448cc3c8a1a47cd838bbbb7862bc437f"
+  },
+  {
+    "path": "print/K1C/GCODE/K06-raspberry-center.gcode.gz",
+    "uncompressed_bytes": 66023350,
+    "uncompressed_sha256": "041e08733cc40d7d32465802f3229dc245158b4c4ada7c8ac572b3013d8cd975"
+  },
+  {
+    "path": "print/K1C/GCODE/K05-dark-grille-mesh.gcode.gz",
+    "uncompressed_bytes": 29826859,
+    "uncompressed_sha256": "1e19c23da979a46f95c9faafba1480532a35eebf9ad2758d80e4824a2d0d9315"
+  },
+  {
+    "path": "print/K1C/GCODE/K07-raspberry-left-rim.gcode.gz",
+    "uncompressed_bytes": 15798396,
+    "uncompressed_sha256": "6d35c063a244edd3653a56ce22589fdcf8ee7fd85c898e1aafaa7d6ac2c3374a"
+  },
+  {
+    "path": "print/K1C/GCODE/K03-spare-battery-left.gcode.gz",
+    "uncompressed_bytes": 15503548,
+    "uncompressed_sha256": "9a9bf1b1d8ea7e7b8357bf270b7528e205b67b0164c975ab1cd511660b4789a2"
+  },
+  {
+    "path": "print/K1C/GCODE/K04-spare-battery-right.gcode.gz",
+    "uncompressed_bytes": 15735573,
+    "uncompressed_sha256": "fb9a1cc7299b2e61000e4b796375b23b7e7e794cf076f12dd7f86894cff14155"
+  },
+  {
+    "path": "print/K1C/GCODE/K01-pink-handle-left-crown.gcode.gz",
+    "uncompressed_bytes": 54287918,
+    "uncompressed_sha256": "a421073b0c6a3e7777eef86a8aae2f31a69283daddf89c2c432695457c3d69ac"
+  },
+  {
+    "path": "print/K1C/GCODE/K00-spare-checks.gcode.gz",
+    "uncompressed_bytes": 3098520,
+    "uncompressed_sha256": "8310e11f53ec060604aaab7cad2182b7acd9e0dd288a8e0108796e7b54c8df6f"
+  },
+  {
+    "path": "print/K1C/GCODE/K08-raspberry-right-rim.gcode.gz",
+    "uncompressed_bytes": 15214132,
+    "uncompressed_sha256": "cdcc435442d2f445cee6bd676405e64a0573e1c1cd57d3aa8068ae802050f94b"
+  }
+]
