@@ -6,6 +6,12 @@ A raspberry bean-shaped case, pink removable-iPad cradle and carry handle, and t
 
 **Prototype / physical validation pending.** Print the small tests before the full case. CAD checks and sliced toolpaths do not establish actual fit, sound quality or carry strength. In particular, the adjuster-foot screw seat is thin and must pass its light-contact test.
 
+## Left-shell repair notice
+
+**The original plate 02 left shell is superseded for new printing following a support-removal cracking report.** Its broad wall was approximately 1.2–1.6 mm. R2 retains the original exterior and interfaces while increasing the main skin target to 3.0 mm. The selected P1S 0.6 mm / 0.32 mm slice uses critical-region tree supports: about 36 g of support, 353 g total, and 9 h 36 min predicted time. The matching small support/overhang sample must pass before a full reprint. Physical release, full-size print quality, fit and carry strength remain unverified. The old files below are archival; changing their slicer wall count alone will not thicken the CAD skin.
+
+With R2 replacing only the left shell, calculated printed case mass is about 1.146 kg and assembled mass is about 2.593–2.604 kg. The original totals below describe P08C, not R2. The separately delivered R2 print checkpoint is not yet mirrored in this repository.
+
 ## Start here
 
 **[Animated 3D assembly guide](https://orbit-print-room-boris.bkozak.chatgpt.site/assembly)** — rotate/explode the actual parts, play assembly steps, and follow hardware lists and checklists. [Source and local-running instructions](docs/animated-assembly-guide/README.md).
